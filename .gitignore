@@ -1,0 +1,10 @@
+credentials.json
+token.json
+.env
+*.env
+*.env.*
+!*.env.example
+.tmp/
+__pycache__/
+*.pyc
+*.pdf

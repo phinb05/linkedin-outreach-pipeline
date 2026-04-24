@@ -1,0 +1,60 @@
+keywords:
+  - workflow automation
+  - AI automation
+  - automation engineer
+  - n8n
+  - zapier
+
+date_posted: past_week
+
+experience_levels:
+  - internship
+  - entry_level
+
+job_types:
+  - part_time
+  - internship
+  - contract
+  - full_time
+
+runs:
+  - name: vietnam
+    locations:
+      - Vietnam
+    remote_modes:
+      - remote
+      - hybrid
+      - on_site
+    max_results: 10
+  - name: worldwide_remote
+    locations:
+      - Worldwide
+    remote_modes:
+      - remote
+    max_results: 10
+
+title_blacklist:
+  - senior
+  - sr
+  - lead
+  - staff
+  - principal
+  - manager
+  - head
+  - director
+  - vp
+  - architect
+  - chief
+
+contacts_per_job: 3
+
+target_titles:
+  - HR Manager
+  - Talent Acquisition
+  - Recruiter
+  - CEO
+  - Founder
+  - Director
+  - Head of People
+  - Head of Operations
+  - Head of Engineering
